@@ -1,0 +1,7 @@
+title: 3D-TURATH
+description: Digital Twins for Saudi Heritage using Gaussian Splatting
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+show_downloads: false
+
